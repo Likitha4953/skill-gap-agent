@@ -1,0 +1,86 @@
+[
+  {
+    "course_id": "C_001",
+    "title": "FastAPI Fundamentals",
+    "provider": "Coursera",
+    "skills": ["FastAPI", "Python", "REST APIs"],
+    "level": "Beginner",
+    "duration_hours": 8,
+    "cost": "Free to audit",
+    "url": "https://www.coursera.org/search?query=fastapi",
+    "certificate": true,
+    "project_based": true
+  },
+  {
+    "course_id": "C_002",
+    "title": "Docker for Developers",
+    "provider": "Udemy",
+    "skills": ["Docker", "DevOps"],
+    "level": "Beginner",
+    "duration_hours": 10,
+    "cost": "Paid",
+    "url": "https://www.udemy.com/topic/docker/",
+    "certificate": true,
+    "project_based": true
+  },
+  {
+    "course_id": "C_003",
+    "title": "LangChain & AI Agents Masterclass",
+    "provider": "DeepLearning.AI",
+    "skills": ["LangChain", "Generative AI", "Python"],
+    "level": "Intermediate",
+    "duration_hours": 15,
+    "cost": "Free",
+    "url": "https://www.deeplearning.ai/short-courses/langchain-for-llm-application-development/",
+    "certificate": true,
+    "project_based": true
+  },
+  {
+    "course_id": "C_004",
+    "title": "AWS Cloud Practitioner Essentials",
+    "provider": "AWS Training",
+    "skills": ["AWS", "Cloud"],
+    "level": "Beginner",
+    "duration_hours": 6,
+    "cost": "Free",
+    "url": "https://aws.amazon.com/training/course-descriptions/cloud-practitioner-essentials/",
+    "certificate": true,
+    "project_based": false
+  },
+  {
+    "course_id": "C_005",
+    "title": "Vector Databases and FAISS",
+    "provider": "Pinecone Academy (Conceptual)",
+    "skills": ["FAISS", "Vector DB", "Python"],
+    "level": "Advanced",
+    "duration_hours": 5,
+    "cost": "Free",
+    "url": "https://github.com/facebookresearch/faiss",
+    "certificate": false,
+    "project_based": true
+  },
+  {
+    "course_id": "C_006",
+    "title": "PostgreSQL Bootcamp",
+    "provider": "Udemy",
+    "skills": ["PostgreSQL", "SQL"],
+    "level": "Beginner",
+    "duration_hours": 12,
+    "cost": "Paid",
+    "url": "https://www.udemy.com/topic/postgresql/",
+    "certificate": true,
+    "project_based": true
+  },
+  {
+    "course_id": "C_007",
+    "title": "Streamlit in 7 Days",
+    "provider": "Streamlit Docs",
+    "skills": ["Streamlit", "Python"],
+    "level": "Beginner",
+    "duration_hours": 4,
+    "cost": "Free",
+    "url": "https://docs.streamlit.io/library/get-started/30-days-of-streamlit",
+    "certificate": false,
+    "project_based": true
+  }
+]

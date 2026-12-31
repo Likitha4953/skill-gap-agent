@@ -1,0 +1,24 @@
+AMARALA - SOFTWARE ENGINEER
+
+Location: Bengaluru, India
+Experience: 2 years building scalable backend APIs and data pipelines.
+
+SKILLS
+- Python
+- SQL
+- Machine Learning
+- Generative AI
+- Streamlit
+- Git
+- REST APIs
+
+EDUCATION
+B.Tech in Computer Science
+
+PROJECTS
+- Built an AI financial advisor using LangChain and Streamlit.
+- Developed REST APIs in Python for a healthcare startup.
+
+INTERESTS
+- AI/ML
+- Backend Systems
